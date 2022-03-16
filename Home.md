@@ -1,4 +1,1 @@
-Welcome to the practice wiki!
-# Good
-
-## Bad
+wiki test
